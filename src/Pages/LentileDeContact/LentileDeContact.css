@@ -1,0 +1,88 @@
+.lentile-page {
+    font-family: 'Arial', sans-serif;
+}
+
+.hero-image {
+    height: 80vh;
+    object-fit: cover;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.5);
+    top: 0;
+    left: 0;
+}
+
+.main-title {
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+}
+
+.cta-btn {
+    background-color: #f05a28;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: #d04e24;
+}
+
+.benefit-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+.benefit-card i {
+    font-size: 3rem;
+    color: #f05a28;
+}
+
+.benefit-card h5 {
+    margin-top: 15px;
+    font-size: 1.4rem;
+}
+
+.testimonial-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.faq-section .accordion-button {
+    font-weight: bold;
+}
+
+.social-media-buttons a {
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}
+
+.btn-facebook {
+    background-color: #3b5998;
+}
+
+.btn-instagram {
+    background-color: #e4405f;
+}
+
+.btn-twitter {
+    background-color: #1da1f2;
+}

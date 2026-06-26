@@ -1,0 +1,20 @@
+/* src/components/Promo.css */
+.container.promo {
+    background-color: #f8f9fa; /* Culoarea de fundal */
+    padding: 20px;
+    border: 1px solid #ddd; /* Bordura */
+    border-radius: 8px; /* Colțuri rotunjite */
+    text-align: center;
+    margin: 20px 0;
+}
+
+.container.promo h3 {
+    font-size: 1.5rem;
+    color: #007bff; /* Culoarea textului pentru titlu */
+    margin-bottom: 10px;
+}
+
+.container.promo p {
+    font-size: 1rem;
+    color: #333; /* Culoarea textului pentru paragraf */
+}

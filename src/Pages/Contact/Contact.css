@@ -1,0 +1,70 @@
+body{
+    justify-content: center !important;
+    background-color: #e8f6fd;
+}
+.bi{
+    margin-left: 20px;
+}
+
+.phone{
+    color: rgb(71, 71, 231);
+}
+
+.email{
+    color: rgb(71, 71, 231);
+}
+.nav-item{
+    margin-left: 100px;
+    justify-content:space-between;
+    
+}
+
+.locati{
+    padding-top: 50px;
+    margin-top: 10vh;
+}
+
+.form{
+    align-items: center;
+    width: 100px !important;
+    height: 100px !important;
+}
+.adres{
+    margin-left: 200px;
+    
+}
+.adres1{
+    margin-left: 100px;
+
+}
+
+.footer1{
+    margin-top: 10vh;
+}
+
+footer {
+    text-align: center;
+    padding: 5px;
+    background-color: #abbaba;
+    color: #000;
+  }
+
+  .btn {
+    margin-top: 1rem;
+  }
+  
+  .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+  }
+  
+  .btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+  }
+  
+  .btn-info {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+  }
+  

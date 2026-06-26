@@ -1,0 +1,48 @@
+.App {
+  text-align: center;
+}
+
+.my-app{
+  background-color: rgb(232, 239, 248);
+  text-align: center;
+}
+
+
+
+/* Animații pentru imagini */
+.team-member img {
+  transition: transform 0.3s ease;
+}
+
+.team-member img:hover {
+  transform: scale(1.1);
+}
+
+/* Schimbarea culorii textului la hover */
+h1:hover, h2:hover {
+  color: #2980b9;
+  transition: color 0.3s ease;
+}
+
+/* Animații pentru butoane (dacă adaugi butoane) */
+button {
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1f6f93;
+}
+
+/* Schimbarea culorii elementelor de timeline la hover */
+.timeline div:hover h4 {
+  color: #e74c3c;
+}
+
+.timeline div:hover::before {
+  background-color: #e74c3c;
+}

@@ -1,0 +1,13 @@
+.phone{
+    color: rgb(71, 71, 231);
+}
+
+.email{
+    color: rgb(71, 71, 231);
+}
+
+
+.nav-item{
+    margin-left: 100px;
+    justify-content:space-between;
+}

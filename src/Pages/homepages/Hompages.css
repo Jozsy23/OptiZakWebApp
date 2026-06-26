@@ -1,0 +1,89 @@
+body{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment:fixed;    
+}
+
+.phone{
+    color: rgb(71, 71, 231);
+}
+
+.email{
+    color: rgb(71, 71, 231);
+}
+
+
+.nav-item{
+    margin-left: 100px;
+    justify-content:space-between;
+    
+}
+
+.carousel-inner{
+    height:fit-content;
+    margin-bottom: 5px;
+}
+
+.carduri{
+    justify-content: space-around;
+}
+
+.style-text{
+    text-transform: uppercase;
+}
+
+.alege2{
+    display: contents;
+    justify-content: space-around;
+}
+
+.promotionale{
+    width: 100% !important;
+    margin-top: 2%;
+    color: blue;
+}
+
+.consultati{
+    justify-content:space-around;
+    display: grid;
+}
+
+.submit{
+    width: 200px;
+    color:red;
+    background-color: blue;
+    text-transform: uppercase;
+    margin-left: 25%;
+}
+
+ .row1{
+    width: 50vh;
+    justify-content: center;
+   }
+
+   .bi-phone{
+    color: aqua !important;
+   }
+
+   .phone{
+    width: 20px !important;
+    color: blue;
+   }
+
+   .bi-envelope-at{
+    margin-left: 30px; 
+   }
+
+   .email{
+    color: blue;
+   }
+
+   .button{
+    color: blue;
+   }
+   footer {
+    text-align: center;
+    padding: 5px;
+    background-color: #abbaba;
+    color: #000;
+  }
