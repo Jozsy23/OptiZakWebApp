@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "/static/css/main.0e13a6a2.css",
-    "main.js": "/static/js/main.7241ff52.js",
-    "static/js/453.1b292982.chunk.js": "/static/js/453.1b292982.chunk.js",
-    "static/media/ASTIGMATISM.jpg": "/static/media/ASTIGMATISM.ac965092a50120c2dafb.jpg",
-    "static/media/PRESMETIOPIA.jpg": "/static/media/PRESMETIOPIA.c085475d3a78ec02bb8a.jpg",
-    "static/media/HYPERMETROPIA.jpg": "/static/media/HYPERMETROPIA.75cd4b8233bf4ef40b45.jpg",
-    "static/media/Miopia.jpg": "/static/media/Miopia.201e2f858444e1f6f154.jpg",
-    "index.html": "/index.html",
-    "main.0e13a6a2.css.map": "/static/css/main.0e13a6a2.css.map",
-    "main.7241ff52.js.map": "/static/js/main.7241ff52.js.map",
-    "453.1b292982.chunk.js.map": "/static/js/453.1b292982.chunk.js.map"
+    "main.css": "./static/css/main.0e13a6a2.css",
+    "main.js": "./static/js/main.66eb9c9b.js",
+    "static/js/453.1b292982.chunk.js": "./static/js/453.1b292982.chunk.js",
+    "static/media/ASTIGMATISM.jpg": "./static/media/ASTIGMATISM.ac965092a50120c2dafb.jpg",
+    "static/media/PRESMETIOPIA.jpg": "./static/media/PRESMETIOPIA.c085475d3a78ec02bb8a.jpg",
+    "static/media/HYPERMETROPIA.jpg": "./static/media/HYPERMETROPIA.75cd4b8233bf4ef40b45.jpg",
+    "static/media/Miopia.jpg": "./static/media/Miopia.201e2f858444e1f6f154.jpg",
+    "index.html": "./index.html",
+    "main.0e13a6a2.css.map": "./static/css/main.0e13a6a2.css.map",
+    "main.66eb9c9b.js.map": "./static/js/main.66eb9c9b.js.map",
+    "453.1b292982.chunk.js.map": "./static/js/453.1b292982.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0e13a6a2.css",
-    "static/js/main.7241ff52.js"
+    "static/js/main.66eb9c9b.js"
   ]
 }
